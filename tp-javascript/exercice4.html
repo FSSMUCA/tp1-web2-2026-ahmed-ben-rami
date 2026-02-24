@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+</head>
+
+<body>
+    <h1>Exercice 4</h1>
+
+    <script>
+
+        let prenom;
+        do {
+            prenom = prompt("Quel est votre prénom ?");
+
+            if (prenom === null) {
+                alert("Il faut entrer votre prenom");
+            }
+        } while (prenom === null);
+
+
+        let age;
+
+        do {
+            age = prompt("Quel est votre âge ?");
+
+            if (age === null) {
+                alert("Il faut entrer votre age");
+            }
+        } while (age === null);
+
+        age = Number(age);
+
+        anneeNaissance = 2026 - age;
+
+        alert(`Bonjour ${prenom} ! Vous êtes né(e) vers ${anneeNaissance}.`);
+
+        let confirmation = confirm("Afficher dans la console ?");
+
+        if (confirmation) {
+            console.log("Prenom : ", prenom);
+            console.log("Age : ", age);
+            console.log("Annee de naissance : ", anneeNaissance);
+        }
+    </script>
+</body>
+
+</html>
