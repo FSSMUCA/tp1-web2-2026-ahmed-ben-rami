@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>TP JavaScript</title>
+</head>
+
+<body>
+    <h1>Exercice 3</h1>
+
+    <script>
+        const TAUX_TVA = 0.2;
+        let prixHT = 130;
+        let prixTTC = prixHT + (TAUX_TVA * prixHT);
+
+        console.log(`Prix HT : ${prixHT} € | TVA (${TAUX_TVA * 100}%) : ${prixHT * TAUX_TVA} € | Prix TTC : ${prixTTC} €`);
+
+        // quand on change TAUX_TVA dans le code, on aura un erreur
+        TAUX_TVA = 0.5; //erreur (Uncaught TypeError: Assignment to constant variable.)
+
+    </script>
+</body>
+
+</html>
